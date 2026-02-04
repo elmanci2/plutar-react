@@ -1,0 +1,62 @@
+{
+  "name": "@plutar/react-native",
+  "version": "0.1.7",
+  "description": "PlutarIcons React Native Component Library",
+  "main": "src/index.ts",
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "react-native": "src/index.ts",
+  "files": [
+    "src",
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "author": "PlutarIcons",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@atomico/rollup-plugin-sizes": "^1.1.4",
+    "@rollup/plugin-replace": "^5.0.5",
+    "@types/node": "^16.18.126",
+    "@types/react": "^18.3.27",
+    "@types/react-native": "^0.72.8",
+    "cheerio": "^1.0.0-rc.12",
+    "esbuild": "^0.20.1",
+    "html-minifier": "^4.0.0",
+    "lodash": "^4.17.21",
+    "prettier": "^3.2.5",
+    "react": "^16.4.2",
+    "react-dom": "^16.4.2",
+    "react-native-svg": "^15.15.2",
+    "rollup": "^4.12.0",
+    "rollup-plugin-dts": "^6.1.0",
+    "rollup-plugin-esbuild": "^6.1.1",
+    "rollup-plugin-license": "^3.2.0",
+    "rollup-plugin-visualizer": "^5.12.0",
+    "svgo": "^3.2.0",
+    "svgson": "^5.3.1",
+    "typescript": "^4.9.5"
+  },
+  "peerDependencies": {
+    "react": ">=16.0.0",
+    "react-native": ">=0.63.0",
+    "react-native-svg": ">=13.14.0"
+  },
+  "keywords": [
+    "icons",
+    "react-icons",
+    "ui-components",
+    "design-system",
+    "vector-icons",
+    "react-component-library",
+    "web-icons",
+    "scalable-icons",
+    "customizable-icons",
+    "icon-library",
+    "react-native-icons"
+  ]
+}
