@@ -1,6 +1,6 @@
-# PlutarIcons React Native
+# PlutarIcons React
 
-Welcome to PlutarIcons for React Native — an extensive library of meticulously crafted icons designed to elevate the visual appeal of your web and mobile applications.
+Welcome to PlutarIcons for React — an extensive library of meticulously crafted icons designed to elevate the visual appeal of your web applications.
 
 ## Features
 
@@ -18,28 +18,27 @@ Access a vast library of icons, ensuring you'll find the exact icon for every co
 To install PlutarIcons, simply run the following command in your project directory:
 
 ```sh
-npm install @plutar/react-native react-native-svg
+npm install @plutar/react
 ```
 
 Or if you prefer using Yarn:
 
 ```sh
-yarn add @plutar/react-native react-native-svg
+yarn add @plutar/react
 ```
 
-Note: `react-native-svg` is a peer dependency and must be installed.
+`react` (>=16.0.0) is the only peer dependency — no extra SVG library required.
 
 ## How to Use
 
 Using PlutarIcons is straightforward. Here’s a quick example of how an icon component can be utilized:
 
 ```jsx
-import { Home01Icon, Icon } from "@plutar/react-native";
-import { View } from "react-native";
+import { Home01Icon, Icon } from "@plutar/react";
 
 const App = () => {
   return (
-    <View>
+    <div>
       {/* Usage with Specific Component */}
       <Home01Icon 
         size={24} 
@@ -54,7 +53,7 @@ const App = () => {
         color="#00FF00" 
         variant="solid"
       />
-    </View>
+    </div>
   );
 };
 export default App;

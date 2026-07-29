@@ -1,19 +1,18 @@
 import React, { forwardRef } from "react";
-import { Svg, Path, Circle, Rect, G } from "react-native-svg";
 import { PlutarIconProps } from "./types";
 
 const SVG_ELEMENTS: Record<string, any> = {
-    path: Path,
-    circle: Circle,
-    rect: Rect,
-    g: G,
+    path: "path",
+    circle: "circle",
+    rect: "rect",
+    g: "g",
 };
 
 const createPlutarIconComponent = (
     iconName: string,
     iconData: any
 ): React.FC<PlutarIconProps> => {
-    const IconComponent = forwardRef<any, PlutarIconProps>(
+    const IconComponent = forwardRef<SVGSVGElement, PlutarIconProps>(
         (
             {
                 color = "currentColor",
@@ -46,7 +45,7 @@ const createPlutarIconComponent = (
             });
 
             return (
-                <Svg
+                <svg
                     ref={ref}
                     width={size}
                     height={size}
@@ -56,7 +55,7 @@ const createPlutarIconComponent = (
                     {...props}
                 >
                     {children}
-                </Svg>
+                </svg>
             );
         }
     );
